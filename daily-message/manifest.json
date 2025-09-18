@@ -1,0 +1,19 @@
+
+ {
+    "manifest_version": 3,
+    "name": "Daily Compliment",
+    "version": "1.0",
+    "description": "Shows a cute compliment in a popup with pixel style.",
+    "action": {
+      "default_popup": "newtab.html",
+      "default_icon": {
+        "48": "images1.jpeg",
+        "128": "images2.jpg"
+      }
+    },
+    "permissions": [],
+    "icons": {
+      "48": "images1.jpeg",
+      "128": "images2.jpg"
+    }
+  }   
